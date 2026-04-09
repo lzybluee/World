@@ -1,0 +1,6 @@
+[submodule "country-profiles"]
+	path = country-profiles
+	url = https://github.com/lzybluee/country-profiles.git
+[submodule "factbook.json"]
+	path = factbook.json
+	url = https://github.com/lzybluee/factbook.json.git
